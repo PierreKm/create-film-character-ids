@@ -1,0 +1,54 @@
+{
+  "project": {
+    "film_or_series": "",
+    "character": "",
+    "purpose": "concept | display | printable_prop | editable_source",
+    "fictional_prop_notice": "FICTIONAL FILM PROP — NOT VALID ID"
+  },
+  "document": {
+    "type": "staff_badge | identity_card | archive_record | permit | other",
+    "sides": "single | double",
+    "aspect_ratio": "4:3",
+    "output_formats": ["png"]
+  },
+  "references": [
+    {
+      "id": "REF_1",
+      "source": "",
+      "role": "identity_primary | identity_detail | layout | material | alternate",
+      "target_subject": "",
+      "use_for": ""
+    }
+  ],
+  "portrait": {
+    "pose": "front-facing chest-up",
+    "expression": "neutral, mouth closed",
+    "required_features": [],
+    "forbidden_elements": ["additional people", "unrelated foreground props"]
+  },
+  "text_contract": [
+    {
+      "side": "front",
+      "region": "",
+      "label": "",
+      "value": "",
+      "style": "print | typewriter | handwriting | stamp",
+      "status": "confirmed | film_supported | fictional"
+    }
+  ],
+  "layout": {
+    "card_framing": "flat, front-facing, complete card",
+    "photo_slot": "",
+    "signature_and_stamp": "",
+    "front_back_arrangement": ""
+  },
+  "materials": {
+    "paper_and_printing": "",
+    "aging_level": "clean | light | moderate | heavy",
+    "protected_regions": ["face center", "name", "core fields", "fictional prop notice"]
+  },
+  "layered_source": {
+    "required": false,
+    "output_format": ""
+  }
+}
